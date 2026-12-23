@@ -18,7 +18,7 @@ struct Splash:View {
     @Environment(\.accessibilityReduceMotion) var reduce
     @State var expand=false
     var body:some View {
-        ZStack { Prism.paper.ignoresSafeArea();VStack(spacing:24){PrismMark().frame(width:145,height:145).scaleEffect(expand ? 1:0.78);Text("ResinRainbow").font(.system(.largeTitle,design:.serif,weight:.black));Text("A studio for color.").foregroundStyle(Prism.muted)} }
+        ZStack { Prism.paper.ignoresSafeArea();VStack(spacing:24){PrismMark().frame(width:145,height:145).scaleEffect(expand ? 1:0.78);Text("Resin Rainbow").font(.system(.largeTitle,design:.serif,weight:.black));Text("A studio for color.").foregroundStyle(Prism.muted)} }
             .onAppear {withAnimation(reduce ? nil:.spring(response:0.5,dampingFraction:0.64)){expand=true}}
     }
 }
