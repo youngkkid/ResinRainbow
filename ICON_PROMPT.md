@@ -1,0 +1,1 @@
+Opaque 1024×1024 full-bleed iOS icon, polished prismatic digital color studio motif: off-white pearl field, deep ink circular aperture, six brilliant geometric spectrum petals/rays around a dark central prism. Flat editorial precision, readable at tiny scale, no text, no borders, no transparency, no rounded corners, no mockup. Local vector rasterized interpretation integrated.

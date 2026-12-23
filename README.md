@@ -1,0 +1,2 @@
+# ResinRainbow
+Offline native SwiftUI color studio. Open ResinRainbow.xcodeproj, choose scheme ResinRainbow, set your own signing team if deploying to a real device, run. iOS 18 minimum; no dependencies/backend. See SPEC.md and QA.md. Color calculations are digital only, no physical resin guidance. Debug onboarding optionally offers examples; Release starts empty.
